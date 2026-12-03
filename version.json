@@ -1,11 +1,10 @@
 {
-  "version_code": 9,
-  "version_name": "0.3.3",
-  "notes": "1. 支持 GitHub 私有仓库更新\n2. 新增 GitHub 下载镜像\n3. 修复详情页解密失败\n4. 人份调节与克重换算\n5. 步骤时长显示",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.3.3/weiyilu-v0.3.3.apk",
+  "version_code": 10,
+  "version_name": "0.3.4",
+  "notes": "1.修复用料重复显示 2.提取页清空按钮 3.库存食材分类 4.支持小红书/B站链接解析",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.3.4/weiyilu-v0.3.4.apk",
   "size": 18416172,
-  "sha256": "1a75bdd24a9f086a28e36e8612c1f9cdf01ca8a61ba0cfbcc87e9d3af12d7e02",
+  "sha256": "d1bb0ff17c5ed2ff0ff327c330964801db3620d0c9fac23921f8861fb4e8a4e8",
   "force": false,
-  "apk_asset": "weiyilu-v0.3.3.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/826196411"
+  "apk_asset": "weiyilu-v0.3.4.apk"
 }
