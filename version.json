@@ -1,11 +1,10 @@
 {
-  "version_code": 10,
-  "version_name": "0.3.4",
-  "notes": "1.修复用料重复显示 2.提取页清空按钮 3.库存食材分类 4.支持小红书/B站链接解析",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.3.4/weiyilu-v0.3.4.apk",
+  "version_code": 11,
+  "version_name": "0.3.5",
+  "notes": "1.菜品三点菜单加删除功能 2.用料去重显示 3.总时长自动汇总 4.音频ASR优先、字幕辅助 5.修复小红书/B站短链识别",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.3.5/weiyilu-v0.3.5.apk",
   "size": 18416172,
-  "sha256": "d1bb0ff17c5ed2ff0ff327c330964801db3620d0c9fac23921f8861fb4e8a4e8",
+  "sha256": "184b259780f40691791f25d085d04fbcb7160b5bfd8ec73185361d8b4662699c",
   "force": false,
-  "apk_asset": "weiyilu-v0.3.4.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/826386420"
+  "apk_asset": "weiyilu-v0.3.5.apk"
 }
