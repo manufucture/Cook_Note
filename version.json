@@ -6,5 +6,6 @@
   "size": 18432556,
   "sha256": "0fb76728061d91815a7652cc57ef9e9357db33b3afec82364f55ba2122ab1e5c",
   "force": false,
-  "apk_asset": "weiyilu-v0.3.8.apk"
+  "apk_asset": "weiyilu-v0.3.8.apk",
+  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/826616842"
 }
