@@ -1,10 +1,10 @@
 {
-  "version_code": 22,
-  "version_name": "0.4.7",
-  "notes": "步骤↔食材联动高亮、封面图渐显、底栏滚动自动隐藏",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.7/weiyilu-v0.4.7.apk",
-  "size": 18596455,
-  "sha256": "0234cd37f013153ea19564bb3568764394827e92461d27a7f8a2d8c4fd2fefd9",
+  "version_code": 23,
+  "version_name": "0.4.8",
+  "notes": "提取草稿可编辑（菜名/用料/步骤），确认后再入库",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.8/weiyilu-v0.4.8.apk",
+  "size": 18612839,
+  "sha256": "238ca27afd21fe9274afde928ff32c4bfe4413c1f4648cd7e6eda22e92ab0105",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.7.apk"
+  "apk_asset": "weiyilu-v0.4.8.apk"
 }
