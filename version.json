@@ -1,10 +1,10 @@
 {
-  "version_code": 19,
-  "version_name": "0.4.4",
-  "notes": "1.更新下载走GitHub镜像加速(16MB/s) 2.Cookie后台无感获取 3.提取新增分享页文案+画面OCR 4.用量自动换算/推算 5.质量门槛自动补全",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.4/weiyilu-v0.4.4.apk",
+  "version_code": 20,
+  "version_name": "0.4.5",
+  "notes": "做菜模式(食材勾选划掉)、空状态蒸汽碗插画、库存空状态",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.5/weiyilu-v0.4.5.apk",
   "size": 18580071,
-  "sha256": "ab261cc6abab4a236f7e487603d6523b19ad379a4f15724f3f6f1282e4452b99",
+  "sha256": "f5aff1b233e64bba9828799ad247227ff231956ef5650af829ddc16b2441a63d",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.4.apk"
+  "apk_asset": "weiyilu-v0.4.5.apk"
 }
