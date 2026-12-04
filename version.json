@@ -1,10 +1,10 @@
 {
-  "version_code": 24,
-  "version_name": "0.4.9",
-  "notes": "主题配色切换（暖橙/鼠尾草/深棕），设置页新增色板选择并持久化",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.9/weiyilu-v0.4.9.apk",
+  "version_code": 25,
+  "version_name": "0.5.0",
+  "notes": "共享元素与视差分层修复、启动页二次加速、列表边缘渐隐、首页时间问候",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.0/weiyilu-v0.5.0.apk",
   "size": 18612839,
-  "sha256": "055b6814171ea13847521080785c197c8df217c633a0c0ed20990b4a4c19e156",
+  "sha256": "d0f2513364bfafb9f0c729a688e3c75eaffd6aaa52c2ebdc4e89f101e3918f0b",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.9.apk"
+  "apk_asset": "weiyilu-v0.5.0.apk"
 }
