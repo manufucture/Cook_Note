@@ -1,11 +1,10 @@
 {
-  "version_code": 16,
-  "version_name": "0.4.1",
-  "notes": "动效系统重构：弹簧物理、错峰入场、页面转场、详情视差头图、底栏滑动指示器、提取进度环、启动页逐字动画、玻璃高光",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.1/weiyilu-v0.4.1.apk",
+  "version_code": 17,
+  "version_name": "0.4.2",
+  "notes": "交互细节：芯片弹簧选中、搜索框聚焦光晕+清除、背景呼吸光、设置错峰入场、玻璃高光",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.2/weiyilu-v0.4.2.apk",
   "size": 18563687,
-  "sha256": "9bc27c25322078dee1fbd17af27ddb712e306455235c973438bac4de2b9fee99",
+  "sha256": "38a017942bfc4d7798898a537639807e76865b54a6463946e8d8386e6e204a9a",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.1.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/830321939"
+  "apk_asset": "weiyilu-v0.4.2.apk"
 }
