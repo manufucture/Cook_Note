@@ -1,10 +1,10 @@
 {
-  "version_code": 25,
-  "version_name": "0.5.0",
-  "notes": "共享元素与视差分层修复、启动页二次加速、列表边缘渐隐、首页时间问候",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.0/weiyilu-v0.5.0.apk",
-  "size": 18612839,
-  "sha256": "d0f2513364bfafb9f0c729a688e3c75eaffd6aaa52c2ebdc4e89f101e3918f0b",
+  "version_code": 26,
+  "version_name": "0.5.1",
+  "notes": "提取失败卡片+一键重试、任务并发限制与超时保护、服务重启僵尸任务自动清理、页面文案充足时跳过视频下载(提速)",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.1/weiyilu-v0.5.1.apk",
+  "size": 18629219,
+  "sha256": "d100ba2276d234672efbea84e8023cae30598aaedb9cc7dddcebde1721cd4985",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.0.apk"
+  "apk_asset": "weiyilu-v0.5.1.apk"
 }
