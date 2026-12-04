@@ -1,11 +1,10 @@
 {
-  "version_code": 14,
-  "version_name": "0.3.8",
-  "notes": "1.修复纯菜名生成报没找到链接 2.菜品封面改为矢量插画(碗/盘/锅/篮+配色+点缀)",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.3.8/weiyilu-v0.3.8.apk",
-  "size": 18432556,
-  "sha256": "0fb76728061d91815a7652cc57ef9e9357db33b3afec82364f55ba2122ab1e5c",
+  "version_code": 15,
+  "version_name": "0.4.0",
+  "notes": "1.严格提取：只用视频音轨/字幕，禁止AI臆想 2.设置模块+平台Cookie获取 3.浮窗菜单动画 4.长按拖动排序 5.下拉刷新+本地缓存 6.制作流程时间线 7.步骤可编辑 8.配餐并入库存",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.0/weiyilu-v0.4.0.apk",
+  "size": 18514535,
+  "sha256": "95ff455e2180cb42026702371aa9a9780e6e9f4dfbf97f7e69a8d90f9968f39f",
   "force": false,
-  "apk_asset": "weiyilu-v0.3.8.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/826616842"
+  "apk_asset": "weiyilu-v0.4.0.apk"
 }
