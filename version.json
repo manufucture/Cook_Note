@@ -1,10 +1,10 @@
 {
-  "version_code": 38,
-  "version_name": "0.6.3",
-  "notes": "1.抖音改为页面内调二维码接口取图(解决风控) 2.修复小红书误判已登录(匿名cookie被当登录态) 3.各平台登录态判定精确化",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.3/weiyilu-v0.6.3.apk",
+  "version_code": 39,
+  "version_name": "0.6.4",
+  "notes": "1.多平台Cookie独立保存(抖音/B站/小红书/快手互不覆盖) 2.B站恢复服务端秒出码 3.小红书改用页面登录态判定 4.清理无用代码",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.4/weiyilu-v0.6.4.apk",
   "size": 18940742,
-  "sha256": "25711952ae0597fa5ee56a23ad8cfcf3d8a8b35352d34d41e9632799fcaf2aca",
+  "sha256": "7412345c1bdfbfe4aae369a56a2ab8b3ea1ff50fe3ba9202dfbb7e348fb98646",
   "force": false,
-  "apk_asset": "weiyilu-v0.6.3.apk"
+  "apk_asset": "weiyilu-v0.6.4.apk"
 }
