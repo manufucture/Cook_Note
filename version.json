@@ -1,10 +1,10 @@
 {
-  "version_code": 35,
-  "version_name": "0.6.0",
-  "notes": "1.修复Retrofit通配符导致编辑/保存/Cookie保存等接口报错 2.三点菜单精确定位到按钮 3.底栏常驻不再随滚动隐藏 4.编辑弹窗UI与App统一",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.0/weiyilu-v0.6.0.apk",
-  "size": 18629446,
-  "sha256": "ddd1b2bbd81c17283b2df0de82f0bf586c8e8ee246dac79aee935c95bf073b86",
+  "version_code": 36,
+  "version_name": "0.6.1",
+  "notes": "1.Cookie登录改为纯二维码(B站已支持，扫码后自动保存) 2.新增粘贴Cookie导入(抖音/小红书可用) 3.设置页检查更新按钮",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.1/weiyilu-v0.6.1.apk",
+  "size": 18940742,
+  "sha256": "9daf9a64114bdf1622e019882bc473ced340f5d16d72a719ed9a42744a6bacc8",
   "force": false,
-  "apk_asset": "weiyilu-v0.6.0.apk"
+  "apk_asset": "weiyilu-v0.6.1.apk"
 }
