@@ -1,10 +1,10 @@
 {
-  "version_code": 32,
-  "version_name": "0.5.7",
-  "notes": "紧急修复：底栏指示器高度失控导致启动白屏/卡死；移除实验性共享元素转场；启动动画加2.6秒兜底",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.7/weiyilu-v0.5.7.apk",
+  "version_code": 33,
+  "version_name": "0.5.8",
+  "notes": "1.修复菜单不显示菜品(服务端500) 2.底栏避开系统导航栏 3.六套低饱和配色+浅色/深色/跟随系统 4.Cookie登录页修复scheme跳转与UA",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.8/weiyilu-v0.5.8.apk",
   "size": 18629446,
-  "sha256": "aaf7ca14a5495bd7361ae8a589c231c84097ab6c0ee50b731599edecb55a262b",
+  "sha256": "5dce64f894d83f054a56d836efcb71f7b1c0f7c1e56c7ebb1595b0640e637d28",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.7.apk"
+  "apk_asset": "weiyilu-v0.5.8.apk"
 }
