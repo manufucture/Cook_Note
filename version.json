@@ -1,10 +1,10 @@
 {
-  "version_code": 31,
-  "version_name": "0.5.6",
-  "notes": "深色模式修复：浮动菜单跟随主题、勾选框与连接线在深色下可见、进度条底轨与骨架屏适配",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.6/weiyilu-v0.5.6.apk",
+  "version_code": 32,
+  "version_name": "0.5.7",
+  "notes": "紧急修复：底栏指示器高度失控导致启动白屏/卡死；移除实验性共享元素转场；启动动画加2.6秒兜底",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.7/weiyilu-v0.5.7.apk",
   "size": 18629446,
-  "sha256": "a4d4f6fd24ec63cbf5bc2b1d9072ffa1c3d76945f60d24274769c27a20c8d3f0",
+  "sha256": "aaf7ca14a5495bd7361ae8a589c231c84097ab6c0ee50b731599edecb55a262b",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.6.apk"
+  "apk_asset": "weiyilu-v0.5.7.apk"
 }
