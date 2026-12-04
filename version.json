@@ -1,10 +1,10 @@
 {
-  "version_code": 36,
-  "version_name": "0.6.1",
-  "notes": "1.Cookie登录改为纯二维码(B站已支持，扫码后自动保存) 2.新增粘贴Cookie导入(抖音/小红书可用) 3.设置页检查更新按钮",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.1/weiyilu-v0.6.1.apk",
+  "version_code": 37,
+  "version_name": "0.6.2",
+  "notes": "Cookie登录改为端内抓二维码：本机WebView加载登录页(真实IP/指纹)，只提取二维码图片展示，扫码成功自动保存Cookie",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.2/weiyilu-v0.6.2.apk",
   "size": 18940742,
-  "sha256": "9daf9a64114bdf1622e019882bc473ced340f5d16d72a719ed9a42744a6bacc8",
+  "sha256": "9812673ce5fa5efb40e8f068a8e7b387d8143571a1f749fefb2a46aa7b0938f4",
   "force": false,
-  "apk_asset": "weiyilu-v0.6.1.apk"
+  "apk_asset": "weiyilu-v0.6.2.apk"
 }
