@@ -1,10 +1,10 @@
 {
-  "version_code": 34,
-  "version_name": "0.5.9",
-  "notes": "Cookie登录改为扫码：桌面UA+平台登录页显示二维码，可截图后在App内相册扫码；新增刷新按钮",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.9/weiyilu-v0.5.9.apk",
+  "version_code": 35,
+  "version_name": "0.6.0",
+  "notes": "1.修复Retrofit通配符导致编辑/保存/Cookie保存等接口报错 2.三点菜单精确定位到按钮 3.底栏常驻不再随滚动隐藏 4.编辑弹窗UI与App统一",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.6.0/weiyilu-v0.6.0.apk",
   "size": 18629446,
-  "sha256": "0ad97ded5b7f97833a34a8d83d28df92c3032e561ef0d306929e65fb771dac19",
+  "sha256": "ddd1b2bbd81c17283b2df0de82f0bf586c8e8ee246dac79aee935c95bf073b86",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.9.apk"
+  "apk_asset": "weiyilu-v0.6.0.apk"
 }
