@@ -1,10 +1,10 @@
 {
-  "version_code": 33,
-  "version_name": "0.5.8",
-  "notes": "1.修复菜单不显示菜品(服务端500) 2.底栏避开系统导航栏 3.六套低饱和配色+浅色/深色/跟随系统 4.Cookie登录页修复scheme跳转与UA",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.8/weiyilu-v0.5.8.apk",
+  "version_code": 34,
+  "version_name": "0.5.9",
+  "notes": "Cookie登录改为扫码：桌面UA+平台登录页显示二维码，可截图后在App内相册扫码；新增刷新按钮",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.9/weiyilu-v0.5.9.apk",
   "size": 18629446,
-  "sha256": "5dce64f894d83f054a56d836efcb71f7b1c0f7c1e56c7ebb1595b0640e637d28",
+  "sha256": "0ad97ded5b7f97833a34a8d83d28df92c3032e561ef0d306929e65fb771dac19",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.8.apk"
+  "apk_asset": "weiyilu-v0.5.9.apk"
 }
