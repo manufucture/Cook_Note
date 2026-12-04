@@ -1,11 +1,10 @@
 {
-  "version_code": 15,
-  "version_name": "0.4.0",
-  "notes": "1.严格提取：只用视频音轨/字幕，禁止AI臆想 2.设置模块+平台Cookie获取 3.浮窗菜单动画 4.长按拖动排序 5.下拉刷新+本地缓存 6.制作流程时间线 7.步骤可编辑 8.配餐并入库存",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.0/weiyilu-v0.4.0.apk",
-  "size": 18514535,
-  "sha256": "95ff455e2180cb42026702371aa9a9780e6e9f4dfbf97f7e69a8d90f9968f39f",
+  "version_code": 16,
+  "version_name": "0.4.1",
+  "notes": "动效系统重构：弹簧物理、错峰入场、页面转场、详情视差头图、底栏滑动指示器、提取进度环、启动页逐字动画、玻璃高光",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.1/weiyilu-v0.4.1.apk",
+  "size": 18563687,
+  "sha256": "9bc27c25322078dee1fbd17af27ddb712e306455235c973438bac4de2b9fee99",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.0.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/830289557"
+  "apk_asset": "weiyilu-v0.4.1.apk"
 }
