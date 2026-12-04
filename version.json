@@ -1,10 +1,10 @@
 {
-  "version_code": 27,
-  "version_name": "0.5.2",
-  "notes": "视觉修复：Hero卡尺寸、卡片阴影与描边、菜品封面改为盘中食物插画、蒸汽线增强",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.2/weiyilu-v0.5.2.apk",
+  "version_code": 28,
+  "version_name": "0.5.3",
+  "notes": "视觉打磨：详情页去除重复菜名、勾选框描边清晰、封面加暗角、深色卡片描边与芯片加强；抽出可复用组件便于渲染自检",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.3/weiyilu-v0.5.3.apk",
   "size": 18629446,
-  "sha256": "c7a707b4ee9b11e6f571d695c7d0204fea1fbc8afb5424892df3677c2bf591e2",
+  "sha256": "c42210e4ca54d756a312b8bab615d79fbaa98201560554929f3d8915e8705bad",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.2.apk"
+  "apk_asset": "weiyilu-v0.5.3.apk"
 }
