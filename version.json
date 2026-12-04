@@ -1,10 +1,10 @@
 {
-  "version_code": 26,
-  "version_name": "0.5.1",
-  "notes": "提取失败卡片+一键重试、任务并发限制与超时保护、服务重启僵尸任务自动清理、页面文案充足时跳过视频下载(提速)",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.1/weiyilu-v0.5.1.apk",
-  "size": 18629219,
-  "sha256": "d100ba2276d234672efbea84e8023cae30598aaedb9cc7dddcebde1721cd4985",
+  "version_code": 27,
+  "version_name": "0.5.2",
+  "notes": "视觉修复：Hero卡尺寸、卡片阴影与描边、菜品封面改为盘中食物插画、蒸汽线增强",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.2/weiyilu-v0.5.2.apk",
+  "size": 18629446,
+  "sha256": "c7a707b4ee9b11e6f571d695c7d0204fea1fbc8afb5424892df3677c2bf591e2",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.1.apk"
+  "apk_asset": "weiyilu-v0.5.2.apk"
 }
