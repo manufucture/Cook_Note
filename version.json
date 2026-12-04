@@ -1,10 +1,10 @@
 {
-  "version_code": 29,
-  "version_name": "0.5.4",
-  "notes": "设置页打磨：Cookie按钮改2x2完整显示平台名、切换模型改为描边按钮、提取进度环抽为可复用组件",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.4/weiyilu-v0.5.4.apk",
-  "size": 18629446,
-  "sha256": "196b0b2d25a990419a455a3f4e9f86bb9b791486f21abf9f82117dfa2b33be19",
+  "version_code": 30,
+  "version_name": "0.5.5",
+  "notes": "详情页用料与时间线改用已验证的公共组件，消除重复实现，保证渲染自检与真机一致",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.5/weiyilu-v0.5.5.apk",
+  "size": 18629442,
+  "sha256": "2ef04e030979a02166e41b80f76186b95b32da4ae11878ca20d81f963b23e7ab",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.4.apk"
+  "apk_asset": "weiyilu-v0.5.5.apk"
 }
