@@ -1,11 +1,10 @@
 {
-  "version_code": 17,
-  "version_name": "0.4.2",
-  "notes": "交互细节：芯片弹簧选中、搜索框聚焦光晕+清除、背景呼吸光、设置错峰入场、玻璃高光",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.2/weiyilu-v0.4.2.apk",
-  "size": 18563687,
-  "sha256": "38a017942bfc4d7798898a537639807e76865b54a6463946e8d8386e6e204a9a",
+  "version_code": 18,
+  "version_name": "0.4.3",
+  "notes": "共享元素转场(列表封面→详情头图)、详情折叠标题栏、拖拽弹簧落位+触觉、用料/步骤错峰",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.3/weiyilu-v0.4.3.apk",
+  "size": 18580071,
+  "sha256": "bf4a9771b14e224cdcf5484fecc872d55c58f450d1acae6c807364c9ecfe0872",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.2.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/830332598"
+  "apk_asset": "weiyilu-v0.4.3.apk"
 }
