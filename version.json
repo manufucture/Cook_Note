@@ -1,11 +1,10 @@
 {
-  "version_code": 18,
-  "version_name": "0.4.3",
-  "notes": "共享元素转场(列表封面→详情头图)、详情折叠标题栏、拖拽弹簧落位+触觉、用料/步骤错峰",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.3/weiyilu-v0.4.3.apk",
+  "version_code": 19,
+  "version_name": "0.4.4",
+  "notes": "1.更新下载走GitHub镜像加速(16MB/s) 2.Cookie后台无感获取 3.提取新增分享页文案+画面OCR 4.用量自动换算/推算 5.质量门槛自动补全",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.4/weiyilu-v0.4.4.apk",
   "size": 18580071,
-  "sha256": "bf4a9771b14e224cdcf5484fecc872d55c58f450d1acae6c807364c9ecfe0872",
+  "sha256": "ab261cc6abab4a236f7e487603d6523b19ad379a4f15724f3f6f1282e4452b99",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.3.apk",
-  "apk_api_url": "https://api.github.com/repos/manufucture/Cook_Note/releases/assets/830348338"
+  "apk_asset": "weiyilu-v0.4.4.apk"
 }
