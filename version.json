@@ -1,10 +1,10 @@
 {
-  "version_code": 30,
-  "version_name": "0.5.5",
-  "notes": "详情页用料与时间线改用已验证的公共组件，消除重复实现，保证渲染自检与真机一致",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.5/weiyilu-v0.5.5.apk",
-  "size": 18629442,
-  "sha256": "2ef04e030979a02166e41b80f76186b95b32da4ae11878ca20d81f963b23e7ab",
+  "version_code": 31,
+  "version_name": "0.5.6",
+  "notes": "深色模式修复：浮动菜单跟随主题、勾选框与连接线在深色下可见、进度条底轨与骨架屏适配",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.5.6/weiyilu-v0.5.6.apk",
+  "size": 18629446,
+  "sha256": "a4d4f6fd24ec63cbf5bc2b1d9072ffa1c3d76945f60d24274769c27a20c8d3f0",
   "force": false,
-  "apk_asset": "weiyilu-v0.5.5.apk"
+  "apk_asset": "weiyilu-v0.5.6.apk"
 }
