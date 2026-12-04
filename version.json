@@ -1,10 +1,10 @@
 {
-  "version_code": 20,
-  "version_name": "0.4.5",
-  "notes": "做菜模式(食材勾选划掉)、空状态蒸汽碗插画、库存空状态",
-  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.5/weiyilu-v0.4.5.apk",
-  "size": 18580071,
-  "sha256": "f5aff1b233e64bba9828799ad247227ff231956ef5650af829ddc16b2441a63d",
+  "version_code": 21,
+  "version_name": "0.4.6",
+  "notes": "步骤勾选+进度条、用料一键入库、列表滚动聚焦缩放、平台Cookie登录状态",
+  "apk_url": "https://github.com/manufucture/Cook_Note/releases/download/v0.4.6/weiyilu-v0.4.6.apk",
+  "size": 18596455,
+  "sha256": "9754458bd12b72b98ed2db6b0f0330a6a9a0c022c1a64758ea9b3fde91449892",
   "force": false,
-  "apk_asset": "weiyilu-v0.4.5.apk"
+  "apk_asset": "weiyilu-v0.4.6.apk"
 }
